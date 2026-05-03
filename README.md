@@ -1,9 +1,8 @@
-## BTW [I use Arch](https://github.com/brandonwkipp/btw-i-use-arch)
+## Status
 
-### Good evening Netizen 👋
-My name is Brandon. How can I help you?
+Too much to tell you; the story keeps changing
 
 ### What am I up to?
-- Working on a VST3 plugin
-- Exploring the state of audio on Linux
-- Using `vim` quite a lot
+- Productivity
+- Corporate synergy
+- Casual Fridays
